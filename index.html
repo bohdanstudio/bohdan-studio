@@ -1,0 +1,1429 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bohdan Studio — графічний дизайн для каналів і брендів</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0f0d0b">
+<meta name="description" content="Bohdan Studio: логотипи, аватари, банери, прев'ю та оформлення для YouTube і Twitch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  @font-face{
+    font-family:'Alegreya'; font-weight:500; font-style:normal; font-display:swap;
+    src:url('assets/fonts/alegreya-500-normal-latin.woff2') format('woff2');
+    unicode-range:U+0000-00FF,U+2000-206F,U+2074,U+20AC,U+2122;
+  }
+  @font-face{
+    font-family:'Alegreya'; font-weight:500; font-style:normal; font-display:swap;
+    src:url('assets/fonts/alegreya-500-normal-cyr.woff2') format('woff2');
+    unicode-range:U+0400-04FF,U+2116;
+  }
+  @font-face{
+    font-family:'Alegreya'; font-weight:500; font-style:italic; font-display:swap;
+    src:url('assets/fonts/alegreya-500-italic-latin.woff2') format('woff2');
+    unicode-range:U+0000-00FF,U+2000-206F,U+2074,U+20AC,U+2122;
+  }
+  @font-face{
+    font-family:'Alegreya'; font-weight:500; font-style:italic; font-display:swap;
+    src:url('assets/fonts/alegreya-500-italic-cyr.woff2') format('woff2');
+    unicode-range:U+0400-04FF,U+2116;
+  }
+  @font-face{
+    font-family:'Alegreya'; font-weight:600; font-style:normal; font-display:swap;
+    src:url('assets/fonts/alegreya-600-normal-latin.woff2') format('woff2');
+    unicode-range:U+0000-00FF,U+2000-206F,U+2074,U+20AC,U+2122;
+  }
+  @font-face{
+    font-family:'Alegreya'; font-weight:600; font-style:normal; font-display:swap;
+    src:url('assets/fonts/alegreya-600-normal-cyr.woff2') format('woff2');
+    unicode-range:U+0400-04FF,U+2116;
+  }
+  @font-face{
+    font-family:'Alegreya'; font-weight:700; font-style:normal; font-display:swap;
+    src:url('assets/fonts/alegreya-700-normal-latin.woff2') format('woff2');
+    unicode-range:U+0000-00FF,U+2000-206F,U+2074,U+20AC,U+2122;
+  }
+  @font-face{
+    font-family:'Alegreya'; font-weight:700; font-style:normal; font-display:swap;
+    src:url('assets/fonts/alegreya-700-normal-cyr.woff2') format('woff2');
+    unicode-range:U+0400-04FF,U+2116;
+  }
+  @font-face{
+    font-family:'Manrope'; font-weight:400; font-style:normal; font-display:swap;
+    src:url('assets/fonts/manrope-400-normal-latin.woff2') format('woff2');
+    unicode-range:U+0000-00FF,U+2000-206F,U+2074,U+20AC,U+2122;
+  }
+  @font-face{
+    font-family:'Manrope'; font-weight:400; font-style:normal; font-display:swap;
+    src:url('assets/fonts/manrope-400-normal-cyr.woff2') format('woff2');
+    unicode-range:U+0400-04FF,U+2116;
+  }
+  @font-face{
+    font-family:'Manrope'; font-weight:500; font-style:normal; font-display:swap;
+    src:url('assets/fonts/manrope-500-normal-latin.woff2') format('woff2');
+    unicode-range:U+0000-00FF,U+2000-206F,U+2074,U+20AC,U+2122;
+  }
+  @font-face{
+    font-family:'Manrope'; font-weight:500; font-style:normal; font-display:swap;
+    src:url('assets/fonts/manrope-500-normal-cyr.woff2') format('woff2');
+    unicode-range:U+0400-04FF,U+2116;
+  }
+  @font-face{
+    font-family:'Manrope'; font-weight:600; font-style:normal; font-display:swap;
+    src:url('assets/fonts/manrope-600-normal-latin.woff2') format('woff2');
+    unicode-range:U+0000-00FF,U+2000-206F,U+2074,U+20AC,U+2122;
+  }
+  @font-face{
+    font-family:'Manrope'; font-weight:600; font-style:normal; font-display:swap;
+    src:url('assets/fonts/manrope-600-normal-cyr.woff2') format('woff2');
+    unicode-range:U+0400-04FF,U+2116;
+  }
+  @font-face{
+    font-family:'Manrope'; font-weight:700; font-style:normal; font-display:swap;
+    src:url('assets/fonts/manrope-700-normal-latin.woff2') format('woff2');
+    unicode-range:U+0000-00FF,U+2000-206F,U+2074,U+20AC,U+2122;
+  }
+  @font-face{
+    font-family:'Manrope'; font-weight:700; font-style:normal; font-display:swap;
+    src:url('assets/fonts/manrope-700-normal-cyr.woff2') format('woff2');
+    unicode-range:U+0400-04FF,U+2116;
+  }
+
+  :root{
+    --void:#0f0d0b;
+    --panel:#171310;
+    --panel-2:#1d1712;
+    --line: rgba(242,234,217,0.12);
+    --red-deep:#6e1717;
+    --red:#9c2b2b;
+    --red-bright:#c23f3f;
+    --gold:#d8a54a;
+    --gold-soft:#eecb84;
+    --ink:#f2ead9;
+    --muted:#a89a86;
+    --muted-2:#77695a;
+  }
+  *{box-sizing:border-box;}
+  html{ background:#0f0d0b; }
+  html{scroll-behavior:smooth; overflow-x:hidden; -webkit-text-size-adjust:100%; text-size-adjust:100%;}
+  @supports (overflow:clip){ html, body{ overflow-x:clip; } }
+  main, footer{ max-width:100%; }
+  img, video, svg{ max-width:100%; }
+  body{
+    margin:0;
+    background:
+      radial-gradient(ellipse 1300px 850px at -10% -10%, rgba(156,43,43,0.24), transparent 68%),
+      radial-gradient(ellipse 1300px 900px at 110% 8%, rgba(216,165,74,0.20), transparent 65%),
+      radial-gradient(ellipse 1000px 800px at -10% 50%, rgba(216,165,74,0.15), transparent 65%),
+      radial-gradient(ellipse 1000px 800px at 108% 45%, rgba(156,43,43,0.14), transparent 62%),
+      radial-gradient(ellipse 1100px 850px at 112% 90%, rgba(156,43,43,0.20), transparent 65%),
+      radial-gradient(ellipse 900px 700px at 8% 108%, rgba(216,165,74,0.14), transparent 62%),
+      var(--void);
+    background-attachment:fixed;
+    color:var(--ink);
+    font-family:'Manrope',sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    cursor:none;
+  }
+  body::before{
+    content:"";
+    position:fixed; inset:0;
+    z-index:1;
+    pointer-events:none;
+    opacity:0.6;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
+  }
+  body::after{
+    content:"";
+    position:fixed; inset:0;
+    z-index:1;
+    pointer-events:none;
+    opacity:0.6;
+    background-image:
+      repeating-linear-gradient(90deg, rgba(242,234,217,0.035) 0px, rgba(242,234,217,0.035) 1px, transparent 1px, transparent 64px);
+  }
+
+  /* full-bleed side ornaments so wide screens don't feel like empty gutters */
+  .side-mark{
+    position:absolute;
+    width:340px; height:340px;
+    opacity:0.05;
+    pointer-events:none;
+    z-index:0;
+  }
+  .side-mark.left{ left:-4%; }
+  .side-mark.right{ right:-4%; }
+  @media (max-width:1100px){ .side-mark{ display:none; } }
+  ::selection{ background:var(--red); color:var(--ink); }
+
+  /* custom neon cursor */
+  .cursor-dot, .cursor-glow{
+    position:fixed;
+    top:0; left:0;
+    border-radius:50%;
+    pointer-events:none;
+    z-index:9999;
+    transform:translate(-50%,-50%);
+  }
+  .cursor-dot{
+    width:7px; height:7px;
+    background:var(--gold-soft);
+    box-shadow:0 0 8px 2px rgba(238,203,132,0.8);
+  }
+  .cursor-glow{
+    width:280px; height:280px;
+    background:radial-gradient(circle, rgba(194,63,63,0.20), rgba(216,165,74,0.10) 40%, transparent 70%);
+    mix-blend-mode:screen;
+    filter:blur(2px);
+    opacity:0;
+    transition:opacity .4s ease;
+  }
+  .cursor-dot{ opacity:0; transition:opacity .4s ease; }
+  .cursor-armed .cursor-glow, .cursor-armed .cursor-dot{ opacity:1; }
+  @media (hover:none), (pointer:coarse){
+    body{ cursor:auto; }
+    .cursor-dot, .cursor-glow{ display:none; }
+  }
+  @media (prefers-reduced-motion: reduce){
+    .cursor-glow{ display:none; }
+  }
+
+  h1,h2,h3,.display{
+    font-family:'Unbounded','Alegreya', serif;
+    font-weight:600;
+    letter-spacing:-0.02em;
+    margin:0;
+  }
+  h1{ font-weight:700; }
+
+  a{ color:inherit; }
+
+  .wrap{
+    max-width:1280px;
+    margin:0 auto;
+    padding:0 32px;
+    position:relative;
+    z-index:2;
+  }
+  header.site, footer{ position:relative; z-index:2; }
+
+  /* ---------- NAV ---------- */
+  header.site{
+    position:sticky; top:0; z-index:50;
+    background:#0f0d0b;
+    border-bottom:1px solid rgba(216,165,74,0.35);
+    box-shadow:
+      0 -300px 0 0 #0f0d0b,
+      0 1px 0 rgba(216,165,74,0.25),
+      0 6px 24px -6px rgba(216,165,74,0.35),
+      0 10px 36px -12px rgba(194,63,63,0.30);
+  }
+  /* ambient neon wash across the whole top panel, always on */
+  header.site::after{
+    content:"";
+    position:absolute; inset:0;
+    z-index:0;
+    pointer-events:none;
+    background:linear-gradient(90deg,
+      rgba(194,63,63,0.12), rgba(216,165,74,0.18) 30%,
+      rgba(216,165,74,0.18) 70%, rgba(194,63,63,0.12));
+    opacity:.6;
+  }
+  /* extra neon highlight that follows the cursor across the top bar, layered
+     on top of the ambient wash so the panel still feels alive on hover */
+  header.site::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:0;
+    pointer-events:none;
+    opacity:0;
+    background:radial-gradient(320px 160px at var(--mx,50%) -10px,
+      rgba(238,203,132,0.55), rgba(194,63,63,0.30) 45%, transparent 75%);
+    transition:opacity .35s ease;
+  }
+  header.site.glow-active::before{ opacity:1; }
+
+  .nav{
+    position:relative; z-index:1;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 32px;
+    max-width:1280px; margin:0 auto;
+    gap:24px;
+  }
+  .nav-right{
+    display:flex; align-items:center; gap:20px;
+  }
+  .nav-socials{
+    display:flex; align-items:center; gap:10px;
+  }
+  .nav-socials a{
+    color:var(--gold-soft);
+    display:flex; align-items:center; justify-content:center;
+    width:38px; height:38px;
+    border-radius:50%;
+    background:rgba(216,165,74,0.10);
+    border:1px solid rgba(216,165,74,0.35);
+    transition:color .2s ease, transform .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease;
+  }
+  .nav-socials a:hover{
+    color:var(--void);
+    background:var(--gold);
+    border-color:var(--gold);
+    transform:translateY(-2px) scale(1.06);
+    box-shadow:0 8px 20px -6px rgba(216,165,74,0.7);
+  }
+  .nav-socials svg{ width:19px; height:19px; }
+  .brand{
+    display:flex; align-items:center; gap:12px;
+    text-decoration:none;
+  }
+  .brand img{
+    width:38px; height:38px; border-radius:8px; object-fit:cover;
+    box-shadow:0 0 0 1px var(--line);
+  }
+  .brand-name{
+    font-family:'Alegreya', serif;
+    font-size:19px;
+    font-weight:600;
+    color:var(--ink);
+  }
+  .nav-links{
+    display:flex; gap:34px;
+    font-size:15px;
+  }
+  .nav-links a{
+    text-decoration:none;
+    color:var(--muted);
+    transition:color .2s ease;
+  }
+  .nav-links a:hover{ color:var(--gold-soft); }
+  .nav-cta{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:14px;
+    font-weight:700;
+    padding:11px 22px;
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:100px;
+    background:linear-gradient(135deg, var(--gold-soft), var(--gold) 60%, var(--red-bright) 130%);
+    color:var(--void);
+    text-decoration:none;
+    white-space:nowrap;
+    transition:all .25s ease;
+    box-shadow:0 6px 20px -6px rgba(216,165,74,0.55), inset 0 1px 0 rgba(255,255,255,0.35);
+  }
+  .nav-cta svg{ width:14px; height:14px; }
+  .nav-cta:hover{
+    box-shadow:0 10px 28px -6px rgba(216,165,74,0.8), inset 0 1px 0 rgba(255,255,255,0.4);
+    transform:translateY(-1px) scale(1.03);
+  }
+  .nav-toggle{ display:none; }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding:96px 0 80px;
+    position:relative;
+  }
+  .hero::before{
+    content:"";
+    position:absolute; inset:-20% 0 auto 0;
+    height:600px;
+    background:radial-gradient(ellipse at 30% 20%, rgba(156,43,43,0.20), transparent 60%),
+               radial-gradient(ellipse at 80% 10%, rgba(216,165,74,0.14), transparent 55%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.15fr 0.85fr;
+    gap:56px;
+    align-items:center;
+    position:relative;
+  }
+  .reveal-up{
+    opacity:0;
+    transform:translateY(16px);
+    animation:reveal-up .8s cubic-bezier(.22,1,.36,1) forwards;
+  }
+  @keyframes reveal-up{ to{ opacity:1; transform:translateY(0); } }
+
+  /* scroll-triggered reveal for content lower on the page */
+  /* reveal-on-scroll starts visible; JS opts elements into the hidden
+     state only once it has confirmed it can also reveal them again */
+  .js-reveal .reveal-on-scroll{
+    opacity:0;
+    transform:translateY(56px) scale(.94);
+    transition:opacity .65s cubic-bezier(.16,1,.3,1), transform .65s cubic-bezier(.16,1,.3,1);
+  }
+  .reveal-on-scroll.is-visible{
+    opacity:1 !important;
+    transform:none !important;
+  }
+  .js-reveal .bubble.reveal-on-scroll{ transform:translateY(46px) scale(.9); }
+  .js-reveal .bubble.reveal-on-scroll.from-left{ transform:translateX(-70px) translateY(20px) scale(.9); }
+  .js-reveal .bubble.reveal-on-scroll.from-right{ transform:translateX(70px) translateY(20px) scale(.9); }
+  @media (prefers-reduced-motion: reduce){
+    .js-reveal .reveal-on-scroll{ opacity:1; transform:none; transition:none; }
+  }
+  .eyebrow-mark{
+    display:flex; align-items:center; gap:10px;
+    color:var(--muted);
+    font-size:14px;
+    margin-bottom:26px;
+    animation-delay:.05s;
+  }
+  .eyebrow-mark svg{ width:16px; height:16px; flex-shrink:0; }
+  .hero h1{
+    font-size:clamp(38px, 5vw, 60px);
+    line-height:1.06;
+    color:var(--ink);
+    animation-delay:.16s;
+  }
+  .hero h1 em{
+    font-style:italic;
+    color:var(--gold-soft);
+  }
+  .hero p.lede{
+    margin-top:26px;
+    max-width:46ch;
+    font-size:18px;
+    color:var(--muted);
+    animation-delay:.28s;
+  }
+  .hero-actions{
+    display:flex; gap:16px; align-items:center;
+    margin-top:38px;
+    flex-wrap:wrap;
+    animation-delay:.4s;
+  }
+  .btn-primary{
+    position:relative;
+    display:inline-flex; align-items:center; gap:10px;
+    background:linear-gradient(135deg, var(--gold-soft), var(--gold) 45%, var(--red-bright) 110%);
+    color:var(--void);
+    text-decoration:none;
+    padding:17px 30px;
+    border-radius:100px;
+    font-weight:700;
+    font-size:15px;
+    letter-spacing:.01em;
+    box-shadow:0 14px 34px -12px rgba(216,165,74,0.65), inset 0 1px 0 rgba(255,255,255,0.35);
+    border:1px solid rgba(255,255,255,0.15);
+    transition:transform .25s cubic-bezier(.22,1,.36,1), box-shadow .25s ease;
+    animation:cta-pulse 3.2s ease-in-out infinite;
+  }
+  @keyframes cta-pulse{
+    0%,100%{ box-shadow:0 14px 34px -12px rgba(216,165,74,0.65), inset 0 1px 0 rgba(255,255,255,0.35); }
+    50%{ box-shadow:0 14px 44px -8px rgba(216,165,74,0.9), inset 0 1px 0 rgba(255,255,255,0.35); }
+  }
+  .btn-primary svg{ width:16px; height:16px; transition:transform .3s ease; }
+  .btn-primary:hover{
+    transform:translateY(-3px) scale(1.02);
+    box-shadow:0 18px 44px -10px rgba(216,165,74,0.95), inset 0 1px 0 rgba(255,255,255,0.4);
+  }
+  .btn-primary:hover svg{ transform:translateX(3px); }
+  .btn-ghost{
+    position:relative;
+    display:inline-flex; align-items:center; gap:8px;
+    text-decoration:none;
+    color:var(--ink);
+    font-size:15px;
+    font-weight:600;
+    padding:15px 24px;
+    border:1px solid var(--line);
+    border-radius:100px;
+    transition:border-color .25s ease, color .25s ease, background .25s ease, gap .25s ease;
+  }
+  .btn-ghost svg{ width:14px; height:14px; opacity:.7; transition:transform .3s ease; }
+  .btn-ghost:hover{ border-color:var(--gold); color:var(--gold-soft); background:rgba(216,165,74,0.08); gap:12px; }
+  .btn-ghost:hover svg{ transform:translateY(2px); opacity:1; }
+  @media (prefers-reduced-motion: reduce){
+    .btn-primary{ animation:none; }
+  }
+
+  .hero-mark{
+    position:relative;
+    display:flex; align-items:center; justify-content:center;
+    opacity:0;
+    animation:mark-in 1s .1s cubic-bezier(.22,1,.36,1) forwards;
+  }
+  @keyframes mark-in{
+    from{ opacity:0; transform:scale(.92); }
+    to{ opacity:1; transform:scale(1); }
+  }
+  .mark-frame{
+    position:relative;
+    width:min(360px, 78vw);
+    aspect-ratio:1;
+    border-radius:28px;
+    background:var(--panel);
+    border:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center;
+    overflow:hidden;
+  }
+  .mark-frame img{
+    width:74%;
+    height:74%;
+    object-fit:contain;
+    filter:drop-shadow(0 20px 40px rgba(0,0,0,0.5));
+    clip-path:inset(0 100% 0 0);
+    animation:ink-reveal 1.4s 0.3s cubic-bezier(.65,0,.35,1) forwards;
+  }
+  @keyframes ink-reveal{
+    to{ clip-path:inset(0 0% 0 0); }
+  }
+  .mark-frame::after{
+    content:"";
+    position:absolute; inset:0;
+    background:linear-gradient(135deg, transparent 40%, rgba(216,165,74,0.08));
+    pointer-events:none;
+  }
+  .nib-caption{
+    position:absolute;
+    bottom:-14px; left:50%;
+    transform:translateX(-50%);
+    background:var(--void);
+    border:1px solid var(--line);
+    padding:8px 16px;
+    border-radius:100px;
+    font-size:13px;
+    color:var(--muted);
+    white-space:nowrap;
+  }
+
+  /* ---------- SECTION HEADS ---------- */
+  .section{ padding:88px 0; border-top:1px solid var(--line); }
+  .section-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:24px;
+    margin-bottom:52px;
+    flex-wrap:wrap;
+  }
+  .section-head h2{
+    font-size:clamp(28px,3.4vw,38px);
+    max-width:22ch;
+  }
+  .section-head p{
+    color:var(--muted);
+    max-width:38ch;
+    font-size:15.5px;
+  }
+  .section-num{
+    font-family:'Alegreya', serif;
+    font-style:italic;
+    color:var(--muted-2);
+    font-size:15px;
+  }
+
+  /* ---------- SERVICES ---------- */
+  .services-list{
+    display:flex; flex-direction:column;
+  }
+  .service-row{
+    display:grid;
+    grid-template-columns:34px 1.3fr 1.7fr;
+    gap:32px;
+    padding:26px 0;
+    border-top:1px solid var(--line);
+    align-items:baseline;
+  }
+  .service-row:last-child{ border-bottom:1px solid var(--line); }
+  .service-row .idx{
+    font-family:'Alegreya', serif;
+    font-style:italic;
+    color:var(--gold);
+    font-size:16px;
+  }
+  .service-row h3{
+    font-size:22px;
+    color:var(--ink);
+    font-weight:500;
+  }
+  .service-row p{
+    color:var(--muted);
+    font-size:15px;
+    margin:0;
+    max-width:52ch;
+  }
+
+  /* ---------- PORTFOLIO ---------- */
+  .cat-block{ margin-bottom:76px; }
+  .cat-block:last-child{ margin-bottom:0; }
+  .cat-title{
+    display:flex; align-items:baseline; gap:16px;
+    margin-bottom:24px;
+  }
+  .cat-title h3{
+    font-size:24px;
+    color:var(--ink);
+    font-weight:500;
+  }
+  .cat-title span{
+    color:var(--muted-2);
+    font-size:14px;
+  }
+  .cat-title::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:var(--line);
+  }
+
+  .grid-media{
+    display:grid;
+    gap:18px;
+  }
+  .grid-media > *{ min-width:0; }
+  .g-banners{ grid-template-columns:1.6fr 1fr; }
+  .g-banners .item:first-child{ grid-row:span 2; }
+  .g-thumbs{ grid-template-columns:1fr 1fr; }
+  .g-triple{ grid-template-columns:repeat(3,1fr); }
+  .g-pair{ grid-template-columns:1fr 1fr; max-width:640px; }
+  .g-single{ grid-template-columns:0.9fr 1.1fr; align-items:center; }
+
+  .item{
+    position:relative;
+    border-radius:14px;
+    overflow:hidden;
+    background:var(--panel);
+    border:1px solid var(--line);
+    transition:transform .45s cubic-bezier(.22,1,.36,1), border-color .3s ease, box-shadow .45s ease;
+  }
+  .item img, .item video{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform .6s cubic-bezier(.22,1,.36,1), filter .45s ease;
+    -webkit-user-select:none;
+    user-select:none;
+    -webkit-user-drag:none;
+    user-drag:none;
+    pointer-events:none;
+  }
+  .item:hover{
+    transform:translateY(-6px);
+    border-color:var(--gold);
+    box-shadow:0 24px 50px -20px rgba(216,165,74,0.35), 0 0 0 1px rgba(216,165,74,0.25);
+  }
+  .item:hover img, .item:hover video{
+    transform:scale(1.045);
+    filter:saturate(1.1);
+  }
+  @media (prefers-reduced-motion: reduce){
+    .item, .item img, .item video{ transition:none; }
+    .item:hover{ transform:none; }
+    .item:hover img, .item:hover video{ transform:none; }
+  }
+  .item video::-webkit-media-controls-start-playback-button,
+  .item video::-webkit-media-controls{ display:none !important; -webkit-appearance:none; }
+  .item.needs-play{ cursor:pointer; }
+  /* кнопка ▶, коли телефон не дав відео запуститись самому */
+  .item.needs-play::before,
+  .item.needs-play::after{
+    content:""; position:absolute; left:50%; top:42%;
+    border-radius:50%; pointer-events:none; z-index:3;
+  }
+  /* м'яке світіння, що пульсує навколо */
+  .item.needs-play::before{
+    width:62px; height:62px; margin:-31px 0 0 -31px;
+    background:radial-gradient(circle, rgba(238,203,132,0.35), rgba(194,63,63,0.12) 45%, transparent 70%);
+    animation:play-halo 2.4s ease-in-out infinite;
+  }
+  /* сама кнопка: золото як у «Замовити дизайн», округлений трикутник */
+  .item.needs-play::after{
+    width:40px; height:40px; margin:-20px 0 0 -20px;
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9.2 6.9c0-.9 1-1.5 1.8-1l7.4 4.6c.7.5.7 1.5 0 2l-7.4 4.6c-.8.5-1.8-.1-1.8-1z' fill='%230f0d0b'/%3E%3C/svg%3E") 54% 50%/19px no-repeat,
+      linear-gradient(135deg, var(--gold-soft), var(--gold) 50%, var(--red-bright) 125%);
+    border:1px solid rgba(255,255,255,0.35);
+    box-shadow:
+      0 0 0 4px rgba(15,13,11,0.35),
+      0 0 0 5px rgba(238,203,132,0.45),
+      0 8px 20px -6px rgba(216,165,74,0.85),
+      inset 0 1px 0 rgba(255,255,255,0.5);
+    transition:transform .25s cubic-bezier(.22,1,.36,1);
+  }
+  .item.needs-play:active::after{ transform:scale(.9); }
+  @media (hover:hover){ .item.needs-play:hover::after{ transform:scale(1.08); } }
+  @keyframes play-halo{
+    0%,100%{ transform:scale(.85); opacity:.7; }
+    50%{ transform:scale(1.15); opacity:1; }
+  }
+  @media (prefers-reduced-motion: reduce){ .item.needs-play::before{ animation:none; } }
+  .item .cap{
+    position:absolute; left:0; right:0; bottom:0;
+    padding:14px 16px;
+    font-size:13px;
+    color:var(--ink);
+    background:linear-gradient(to top, rgba(10,8,7,0.88), transparent);
+  }
+  .item .cap span{
+    display:block;
+    color:var(--muted);
+    font-size:12px;
+    margin-top:2px;
+  }
+
+  .illus-note{
+    padding:0 8px;
+  }
+  .illus-note h4{
+    font-family:'Alegreya', serif;
+    font-weight:500;
+    font-size:20px;
+    color:var(--ink);
+    margin-bottom:12px;
+  }
+  .illus-note p{
+    color:var(--muted);
+    font-size:15px;
+    max-width:40ch;
+  }
+
+  /* ---------- ABOUT / PROCESS strip ---------- */
+  .about-grid{
+    display:grid;
+    grid-template-columns:0.9fr 1.1fr;
+    gap:64px;
+    align-items:start;
+  }
+  .about-grid img{
+    width:100%;
+    border-radius:16px;
+    border:1px solid var(--line);
+  }
+  .about-copy p{
+    color:var(--muted);
+    font-size:16.5px;
+    max-width:56ch;
+  }
+  .about-copy p + p{ margin-top:16px; }
+  .tools-row{
+    margin-top:30px;
+    display:flex; flex-wrap:wrap; gap:10px;
+  }
+  .tools-row span{
+    font-size:13px;
+    padding:7px 14px;
+    border:1px solid var(--line);
+    border-radius:100px;
+    color:var(--muted);
+  }
+
+  /* ---------- CONTACT ---------- */
+  .contact-panel{
+    background:linear-gradient(135deg, var(--panel-2), var(--panel));
+    border:1px solid var(--line);
+    border-radius:22px;
+    padding:64px;
+    display:grid;
+    grid-template-columns:1.2fr 0.8fr;
+    gap:40px;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .contact-panel::before{
+    content:"";
+    position:absolute; right:-80px; top:-80px;
+    width:280px; height:280px;
+    background:radial-gradient(circle, rgba(216,165,74,0.18), transparent 70%);
+  }
+  .contact-panel h2{
+    font-size:clamp(26px,3vw,34px);
+    max-width:16ch;
+  }
+  .contact-panel p{
+    color:var(--muted);
+    margin-top:14px;
+    max-width:42ch;
+  }
+  .contact-links{
+    display:flex; flex-direction:column; gap:12px;
+  }
+  .contact-link{
+    display:flex; align-items:center; justify-content:space-between;
+    text-decoration:none;
+    color:var(--ink);
+    padding:16px 20px;
+    border:1px solid var(--line);
+    border-radius:12px;
+    font-size:15px;
+    background:rgba(0,0,0,0.18);
+    transition:border-color .2s ease;
+  }
+  button.contact-link{
+    width:100%;
+    font-family:inherit;
+    font-size:inherit;
+    color:inherit;
+    cursor:pointer;
+    text-align:left;
+    -webkit-appearance:none;
+    appearance:none;
+    margin:0;
+  }
+  .contact-link:hover{ border-color:var(--gold); }
+  .contact-link .go{ color:var(--gold-soft); }
+  #copyEmailGo{
+    cursor:pointer;
+    padding:6px 12px;
+    border-radius:100px;
+    border:1px solid rgba(216,165,74,0.4);
+    transition:background .2s ease, color .2s ease;
+  }
+  #copyEmailGo:hover{ background:var(--gold); color:var(--void); }
+  .contact-link{ gap:8px 12px; flex-wrap:wrap; min-width:0; }
+  .contact-link .go{ white-space:nowrap; }
+  .contact-link .label{ display:flex; flex-direction:column; gap:2px; min-width:0; }
+  .contact-link .label small{ overflow-wrap:anywhere; }
+  .contact-link .label small{ color:var(--muted-2); font-size:12px; }
+  .contact-logo{
+    display:flex; align-items:center; gap:10px;
+    margin-bottom:22px;
+  }
+  .contact-logo img{ width:30px; height:30px; border-radius:7px; }
+  .contact-logo span{ font-size:14px; color:var(--muted); }
+  .social-row{
+    display:flex; gap:10px; margin-top:16px; flex-wrap:wrap;
+  }
+  .social-pill{
+    text-decoration:none;
+    color:var(--muted);
+    font-size:13.5px;
+    padding:9px 16px;
+    border:1px solid var(--line);
+    border-radius:100px;
+    transition:all .2s ease;
+  }
+  .social-pill:hover{ color:var(--gold-soft); border-color:var(--gold); }
+
+  /* ---------- TESTIMONIALS (Telegram-style chat bubbles) ---------- */
+  .bubble-grid{
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+    max-width:760px;
+    margin:0 auto;
+  }
+  .bubble{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:20px 20px 20px 5px;
+    padding:18px 22px;
+    position:relative;
+    max-width:82%;
+    align-self:flex-start;
+    box-shadow:0 10px 28px -18px rgba(0,0,0,0.6);
+  }
+  .bubble.from-right{
+    align-self:flex-end;
+    border-radius:20px 20px 5px 20px;
+    background:linear-gradient(135deg, rgba(156,43,43,0.28), rgba(216,165,74,0.14));
+    border-color:rgba(216,165,74,0.28);
+  }
+  .bubble.wide{ max-width:92%; }
+  .bubble-head{
+    display:flex; align-items:center; gap:10px;
+    margin-bottom:10px;
+  }
+  .bubble-avatar{
+    width:34px; height:34px;
+    border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Unbounded', serif;
+    font-weight:600;
+    font-size:13px;
+    color:var(--void);
+    flex-shrink:0;
+  }
+  .bubble-name{ font-size:14.5px; color:var(--ink); font-weight:600; }
+  .bubble p{
+    color:var(--muted);
+    font-size:14.5px;
+    margin:0;
+    line-height:1.55;
+  }
+
+  footer{
+    padding:36px 0 48px;
+    color:var(--muted-2);
+    font-size:13px;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:12px;
+  }
+
+  @media (max-width: 860px){
+    .nav-links{ display:none; }
+    .hero-grid{ grid-template-columns:1fr; }
+    .hero-mark{ order:-1; margin-bottom:12px; }
+    .mark-frame{ width:220px; margin:0 auto; }
+    .about-grid{ grid-template-columns:1fr; }
+    .g-banners{ grid-template-columns:1fr; }
+    .g-banners .item:first-child{ grid-row:auto; }
+    .g-thumbs, .g-triple, .g-pair{ grid-template-columns:1fr 1fr; }
+    .g-single{ grid-template-columns:1fr; }
+    .service-row{ grid-template-columns:24px 1fr; }
+    .service-row p{ grid-column:2/3; }
+    .contact-panel{ grid-template-columns:1fr; padding:40px 28px; }
+    .bubble{ max-width:92%; }
+  }
+  @media (max-width:520px){
+    .g-triple{ grid-template-columns:1fr 1fr; }
+    .g-triple .item:last-child{ grid-column:1/3; }
+    .wrap{ padding:0 20px; }
+  }
+
+  /* ---------- MOBILE: nothing may be wider than the screen ---------- */
+  @media (max-width:860px){
+    /* side-sliding chat bubbles pushed the page wider while animating */
+    .js-reveal .bubble.reveal-on-scroll.from-left,
+    .js-reveal .bubble.reveal-on-scroll.from-right{ transform:translateY(40px) scale(.94); }
+    .cat-title{ flex-wrap:wrap; gap:4px 12px; }
+    .cat-title h3{ font-size:20px; }
+    .cat-title::after{ flex-basis:100%; }
+    .section-head h2, .contact-panel h2{ overflow-wrap:anywhere; }
+  }
+  @media (max-width:640px){
+    .nav{ padding:12px 16px; gap:12px; }
+    .nav-socials{ display:none; }          /* ті ж посилання є в блоці «Контакти» */
+    .nav-cta{ padding:10px 16px; font-size:13px; }
+    .hero{ padding-top:56px; padding-bottom:56px; }
+    .hero h1{ font-size:clamp(27px, 8.2vw, 38px); overflow-wrap:anywhere; }
+    .hero p.lede{ font-size:16.5px; }
+    .section{ padding-top:64px; padding-bottom:64px; }
+    .contact-panel{ padding:32px 20px; }
+    .contact-link{ padding:14px 16px; }
+  }
+  @media (max-width:520px){
+    .g-pair{ grid-template-columns:1fr; }
+  }
+  @media (max-width:360px){
+    .nav-cta svg{ display:none; }
+    .g-thumbs, .g-pair{ grid-template-columns:1fr; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .mark-frame img{ animation:none; clip-path:none; }
+    .reveal-up, .hero-mark{ animation:none; opacity:1; transform:none; }
+  }
+
+  /* ---------- SCROLL REVEAL ---------- */
+
+  /* subtle alternating section tint to break up flat black */
+  .section:nth-of-type(even){
+    position:relative;
+  }
+  .section:nth-of-type(even)::before{
+    content:"";
+    position:absolute; top:0; bottom:0; left:calc(50% - 50vw); right:calc(50% - 50vw);
+    background:linear-gradient(180deg, transparent, rgba(156,43,43,0.06) 35%, rgba(216,165,74,0.06) 65%, transparent);
+    pointer-events:none;
+    z-index:-1;
+  }
+
+  /* watermark behind hero to soften side emptiness */
+  .hero-watermark{
+    position:absolute;
+    top:50%; left:-6%;
+    width:640px; height:640px;
+    transform:translateY(-50%);
+    opacity:0.05;
+    pointer-events:none;
+    z-index:0;
+  }
+  @media (max-width:860px){ .hero-watermark{ display:none; } }
+</style>
+</head>
+<body>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<header class="site">
+  <nav class="nav">
+    <a href="#top" class="brand" aria-label="Bohdan Studio">
+      <img src="assets/logo.jpg" alt="Bohdan Studio">
+    </a>
+    <div class="nav-links">
+      <a href="#roboty">Роботи</a>
+      <a href="#poslugy">Послуги</a>
+      <a href="#vidguky">Відгуки</a>
+      <a href="#pro">Про мене</a>
+      <a href="#kontakty">Контакти</a>
+    </div>
+    <div class="nav-right">
+      <div class="nav-socials">
+        <a href="https://t.me/BohdanStudio" target="_blank" rel="noopener" aria-label="Telegram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4 3 11l6 2m12-9-3.5 16L11 15m10-11L11 15m0 0-3 5.5V15"/></svg>
+        </a>
+        <a href="https://www.instagram.com/bohdan_studi0" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@bohdanstudio" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.2a3.2 3.2 0 1 1-2.4-3.1M14 4c.6 2 2.2 3.4 4.2 3.6"/></svg>
+        </a>
+      </div>
+      <a href="https://t.me/b0hdanc1k" target="_blank" rel="noopener" class="nav-cta">
+        Замовити дизайн
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <svg class="hero-watermark" viewBox="0 0 24 24" fill="none" stroke="var(--gold-soft)" stroke-width="0.6" aria-hidden="true">
+      <path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/>
+    </svg>
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow-mark reveal-up">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg>
+          Графічний дизайн
+        </div>
+        <h1 class="reveal-up">Візуальний образ для твого <em>каналу</em>, стріму чи бренду</h1>
+        <p class="lede reveal-up">Логотипи, аватари, банери, прев'ю та повне оформлення для YouTube і Twitch — а ще візуальний контент для соцмереж і онлайн-проєктів. Роблю так, щоб на твій контент хотілося натиснути.</p>
+        <div class="hero-actions reveal-up">
+          <a href="#kontakty" class="btn-primary">
+            Обговорити проєкт
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#roboty" class="btn-ghost">
+            Дивитись роботи
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-mark">
+        <div class="mark-frame">
+          <img src="assets/logo.jpg" alt="Логотип Bohdan Studio — літера B у вигляді пера">
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section wrap" id="poslugy">
+    <svg class="side-mark right" viewBox="0 0 24 24" fill="none" stroke="var(--gold-soft)" stroke-width="0.5" aria-hidden="true" style="top:10%;"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg>
+    <div class="section-head reveal-on-scroll">
+      <h2>Що я роблю</h2>
+      <p>Від першого ескізу логотипа до готового пакету банерів на весь канал.</p>
+    </div>
+    <div class="services-list">
+      <div class="service-row reveal-on-scroll">
+        <div class="idx">01</div>
+        <h3>Логотипи та айдентика</h3>
+        <p>Знак і фірмовий стиль, які лишаються впізнаваними у будь-якому розмірі — від фавікону до банера.</p>
+      </div>
+      <div class="service-row reveal-on-scroll">
+        <div class="idx">02</div>
+        <h3>Аватари та маскоти</h3>
+        <p>Статичні й анімовані аватари для профілю, Discord чи Telegram — з характером, а не зі стоку.</p>
+      </div>
+      <div class="service-row reveal-on-scroll">
+        <div class="idx">03</div>
+        <h3>Оформлення YouTube і Twitch</h3>
+        <p>Банер каналу, панелі, оверлеї, а також анімовані екрани «старт / пауза / офлайн» для трансляцій.</p>
+      </div>
+      <div class="service-row reveal-on-scroll">
+        <div class="idx">04</div>
+        <h3>Прев'ю для відео</h3>
+        <p>Тамбнейли, які виділяються у стрічці рекомендацій і чесно відображають зміст ролика.</p>
+      </div>
+      <div class="service-row reveal-on-scroll">
+        <div class="idx">05</div>
+        <h3>Контент для соцмереж</h3>
+        <p>Пости, банери й анонси для Telegram, Instagram та інших майданчиків у єдиному візуальному стилі.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="section wrap" id="roboty">
+    <svg class="side-mark left" viewBox="0 0 24 24" fill="none" stroke="var(--red-bright)" stroke-width="0.5" aria-hidden="true" style="top:35%;"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg>
+    <div class="section-head reveal-on-scroll">
+      <h2>Роботи</h2>
+      <p>Кілька прикладів з останніх проєктів — оформлення для стримерів, тамбнейли, аватари й ілюстрації.</p>
+    </div>
+
+    <div class="cat-block">
+      <div class="cat-title"><h3>Оформлення каналів</h3><span>Twitch · YouTube · Telegram</span></div>
+      <div class="grid-media g-banners">
+        <div class="item reveal-on-scroll">
+          <img src="assets/banner-main.jpg" alt="Головний банер каналу «Горб Сергій»">
+          <div class="cap">Банер каналу<span>YouTube / Twitch</span></div>
+        </div>
+        <div class="item reveal-on-scroll">
+          <img src="assets/banner-offline.jpg" alt="Заставка Offline">
+          <div class="cap">Заставка «Offline»<span>Twitch</span></div>
+        </div>
+        <div class="item reveal-on-scroll">
+          <img src="assets/banner-invite.jpg" alt="Банер запрошення на стрім">
+          <div class="cap">Анонс стріму<span>Twitch</span></div>
+        </div>
+      </div>
+      <div class="grid-media g-pair" style="margin-top:18px;">
+        <div class="item reveal-on-scroll">
+          <img src="assets/banner-telegram.png" alt="Банер Telegram-каналу" style="object-fit:contain; background:#0b0a09;">
+          <div class="cap">Банер Telegram-каналу</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-block">
+      <div class="cat-title"><h3>Прев'ю для відео</h3><span>Тамбнейли</span></div>
+      <div class="grid-media g-thumbs">
+        <div class="item reveal-on-scroll">
+          <img src="assets/thumb-metro.jpg" alt="Прев'ю проходження Metro Exodus">
+          <div class="cap">Metro Exodus<span>Проходження українською</span></div>
+        </div>
+        <div class="item reveal-on-scroll">
+          <img src="assets/thumb-unboxing.jpg" alt="Прев'ю розпаковки мікрофона">
+          <div class="cap">Розпаковка на стрімі<span>Rode NT-USB+</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-block">
+      <div class="cat-title"><h3>Анімовані екрани для трансляцій</h3><span>Loop-відео</span></div>
+      <div class="grid-media g-triple">
+        <div class="item reveal-on-scroll">
+          <video src="assets/overlay-start.mp4" poster="assets/posters/overlay-start.jpg" preload="auto" autoplay loop muted playsinline></video>
+          <div class="cap">Старт стріму</div>
+        </div>
+        <div class="item reveal-on-scroll">
+          <video src="assets/overlay-pause.mp4" poster="assets/posters/overlay-pause.jpg" preload="auto" autoplay loop muted playsinline></video>
+          <div class="cap">Пауза</div>
+        </div>
+        <div class="item reveal-on-scroll">
+          <video src="assets/overlay-road.mp4" poster="assets/posters/overlay-road.jpg" preload="auto" autoplay loop muted playsinline></video>
+          <div class="cap">IRL «В дорозі»</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-block">
+      <div class="cat-title"><h3>Анімації на донат</h3><span>Алерти для стрімів</span></div>
+      <div class="grid-media g-pair">
+        <div class="item reveal-on-scroll">
+          <video src="assets/avatar-coin.mp4" poster="assets/posters/avatar-coin.jpg" preload="auto" autoplay loop muted playsinline aria-label="Анімація на донат: монета"></video>
+          <div class="cap">Монета<span>Анімація на донат</span></div>
+        </div>
+        <div class="item reveal-on-scroll">
+          <video src="assets/sticker-gem.mp4" poster="assets/posters/sticker-gem.jpg" preload="auto" autoplay loop muted playsinline style="background:#fff;" aria-label="Анімація на донат: купюра"></video>
+          <div class="cap">Купюра<span>Анімація на донат</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-block">
+      <div class="cat-title"><h3>Ілюстрація персонажа</h3><span>Ключовий образ каналу</span></div>
+      <div class="grid-media g-single">
+        <div class="item reveal-on-scroll">
+          <img src="assets/illustration-portrait.jpg" alt="Ілюстрація образу для каналу «Горб Сергій»">
+        </div>
+        <div class="illus-note">
+          <h4>Ключовий візуальний образ</h4>
+          <p>Персонаж, який потім лягає в основу банерів, аватарів і прев'ю — так канал впізнають з першого кадру, на будь-якому майданчику.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section wrap" id="pro">
+    <svg class="side-mark right" viewBox="0 0 24 24" fill="none" stroke="var(--gold-soft)" stroke-width="0.5" aria-hidden="true" style="top:20%;"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg>
+    <div class="about-grid reveal-on-scroll">
+      <img src="assets/logo.jpg" alt="Bohdan Studio">
+      <div class="about-copy">
+        <h2 style="margin-bottom:18px; font-size:clamp(26px,3vw,34px);">Про мене</h2>
+        <p>Я — графічний дизайнер, працюю під іменем Bohdan Studio. Створюю логотипи, аватари, банери, прев'ю та повне візуальне оформлення для YouTube і Twitch, а також контент для соцмереж і онлайн-проєктів.</p>
+        <p>Найчастіше працюю зі стримерами й авторами відео: беру один ключовий образ каналу і розгортаю його в цілісний набір — від аватара до анімованих екранів трансляції — щоб усе виглядало як один продуманий бренд, а не набір випадкових картинок.</p>
+        <div class="tools-row">
+          <span>Photoshop</span>
+          <span>Illustrator</span>
+          <span>After Effects</span>
+          <span>Figma</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section wrap" id="vidguky">
+    <svg class="side-mark left" viewBox="0 0 24 24" fill="none" stroke="var(--red-bright)" stroke-width="0.5" aria-hidden="true" style="top:15%;"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg>
+    <div class="section-head reveal-on-scroll">
+      <h2>Що кажуть клієнти</h2>
+      <p>Відгуки стримерів і авторів каналів, з якими вже працював — без редагування, як писали в Telegram.</p>
+    </div>
+    <div class="bubble-grid">
+      <div class="bubble wide from-left reveal-on-scroll">
+        <div class="bubble-head">
+          <div class="bubble-avatar" style="background:var(--gold-soft);">ГС</div>
+          <span class="bubble-name">Горб Сергій</span>
+        </div>
+        <p>Вперше в житті мої стріми на Твіч та Тік Ток заграли такими фарбами. Богдан має талант до дизайну, має своє унікальне бачення та родзинку в оформленні та креативі. Рекомендую всім, хто хоче круто оформити своє робоче місце або підняти свій стрім на новий рівень.</p>
+      </div>
+      <div class="bubble from-right reveal-on-scroll">
+        <div class="bubble-head">
+          <div class="bubble-avatar" style="background:#8fb6a8;">S</div>
+          <span class="bubble-name">Serhii</span>
+        </div>
+        <p>Дуже креативно підходиш до справи, в мене нереально круто оформлення стриму зробив.</p>
+      </div>
+      <div class="bubble from-left reveal-on-scroll">
+        <div class="bubble-head">
+          <div class="bubble-avatar" style="background:#c9a0dc;">Bb</div>
+          <span class="bubble-name">Bb</span>
+        </div>
+        <p>Дуже креативно і класно, рекомендую.</p>
+      </div>
+      <div class="bubble from-right reveal-on-scroll">
+        <div class="bubble-head">
+          <div class="bubble-avatar" style="background:#e0a86a;">Х</div>
+          <span class="bubble-name">Homyak</span>
+        </div>
+        <p>Крутезний хлопець, допомагає з будь-яким оформленням, я — задоволений)</p>
+      </div>
+      <div class="bubble from-left reveal-on-scroll">
+        <div class="bubble-head">
+          <div class="bubble-avatar" style="background:#7fb8d6;">ОМ</div>
+          <span class="bubble-name">Октавіан Москалюк</span>
+        </div>
+        <p>Дуже хороший рівень виконання завдань з оформлення каналів, стрімів. Завжди старається витягти максимум, рекомендую до співпраці.</p>
+      </div>
+      <div class="bubble from-right reveal-on-scroll">
+        <div class="bubble-head">
+          <div class="bubble-avatar" style="background:#d68a8a;">Г</div>
+          <span class="bubble-name">Гомилкин</span>
+        </div>
+        <p>Бодя — жйосткий чел. Старается. Помогает со всем! Делает красивое оформление канала/стримов.</p>
+      </div>
+      <div class="bubble from-left reveal-on-scroll">
+        <div class="bubble-head">
+          <div class="bubble-avatar" style="background:#a9b6d9;">MK</div>
+          <span class="bubble-name">Mr.king</span>
+        </div>
+        <p>Топовий тіп, який робить шикарний дизайн. Якщо потрібно щось оформити або крутий дизайн — рекомендую звернутись до нього)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section wrap" id="kontakty">
+    <div class="contact-panel reveal-on-scroll">
+      <div>
+        <div class="contact-logo">
+          <img src="assets/logo.jpg" alt="Bohdan Studio">
+        </div>
+        <h2>Не знаєш, як зробити свій стрім кращим?</h2>
+        <p>Допоможу створити стильне оформлення, яке привертає увагу та робить твій канал впізнаваним. Розберемо твій канал, підкажу, що можна покращити в оформленні, стилі та подачі, щоб стрім виглядав професійніше та привертав більше уваги.</p>
+        <div class="social-row">
+          <a class="social-pill" href="https://www.instagram.com/bohdan_studi0" target="_blank" rel="noopener">Instagram</a>
+          <a class="social-pill" href="https://www.tiktok.com/@bohdanstudio" target="_blank" rel="noopener">TikTok</a>
+          <a class="social-pill" href="https://t.me/VidguksBohdanStudio" target="_blank" rel="noopener">Відгуки в Telegram</a>
+        </div>
+      </div>
+      <div class="contact-links">
+        <a class="contact-link" href="https://t.me/BohdanStudio" target="_blank" rel="noopener">
+          <span class="label">Канал і портфоліо<small>Telegram</small></span>
+          <span class="go">відкрити →</span>
+        </a>
+        <a class="contact-link" href="https://t.me/b0hdanc1k" target="_blank" rel="noopener">
+          <span class="label">Замовити дизайн<small>@b0hdanc1k</small></span>
+          <span class="go">написати →</span>
+        </a>
+        <a class="contact-link" href="mailto:bohdanstudio93@gmail.com" id="emailLink">
+          <span class="label">Email<small>bohdanstudio93@gmail.com</small></span>
+          <span class="go" id="copyEmailGo" data-email="bohdanstudio93@gmail.com" role="button" tabindex="0" title="Скопіювати адресу">скопіювати</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Bohdan Studio</span>
+  <span>Графічний дизайн · Україна</span>
+</footer>
+
+<script>
+  (function(){
+    var supportsHover = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!supportsHover || reduced) return;
+
+    var dot = document.getElementById('cursorDot');
+    var glow = document.getElementById('cursorGlow');
+    var mx = window.innerWidth/2, my = window.innerHeight/2;
+    var gx = mx, gy = my;
+
+    var armed = false;
+    window.addEventListener('mousemove', function(e){
+      mx = e.clientX; my = e.clientY;
+      if(!armed){ gx = mx; gy = my; armed = true; document.body.classList.add('cursor-armed'); }
+      dot.style.left = mx + 'px';
+      dot.style.top = my + 'px';
+    });
+
+    function raf(){
+      gx += (mx - gx) * 0.12;
+      gy += (my - gy) * 0.12;
+      glow.style.left = gx + 'px';
+      glow.style.top = gy + 'px';
+      requestAnimationFrame(raf);
+    }
+    raf();
+
+    document.addEventListener('mouseleave', function(){ glow.style.opacity = '0'; });
+    document.addEventListener('mouseenter', function(){ glow.style.opacity = '1'; });
+  })();
+
+  // neon highlight that tracks the cursor across the top bar, so the glow
+  // reads clearly instead of looking "cut off" when it passes under the header
+  (function(){
+    var header = document.querySelector('header.site');
+    if(!header) return;
+    var supportsHover = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+    if(!supportsHover) return;
+
+    var hx = window.innerWidth/2;
+    var raf = null;
+
+    function setVar(){
+      header.style.setProperty('--mx', hx + 'px');
+      raf = null;
+    }
+    window.addEventListener('mousemove', function(e){
+      hx = e.clientX;
+      var within = e.clientY <= header.getBoundingClientRect().bottom;
+      header.classList.toggle('glow-active', within);
+      if(within && raf === null){ raf = requestAnimationFrame(setVar); }
+    });
+    document.addEventListener('mouseleave', function(){ header.classList.remove('glow-active'); });
+  })();
+
+  // scroll-triggered reveal — replays every time an element enters/leaves
+  // the viewport, in both scroll directions, instead of firing only once
+  (function(){
+    var els = document.querySelectorAll('.reveal-on-scroll');
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduced || !('IntersectionObserver' in window) || !els.length){
+      return; // stays in default visible state, no hidden class ever applied
+    }
+    // opt in to the hidden starting state only now that we can guarantee a reveal
+    document.documentElement.classList.add('js-reveal');
+
+    // precompute a stable stagger delay per element based on its position
+    // among its reveal-on-scroll siblings, so repeated toggles don't grow
+    var byParent = new Map();
+    els.forEach(function(el){
+      var parent = el.parentElement;
+      var n = byParent.get(parent) || 0;
+      el.style.transitionDelay = Math.min(n * 70, 350) + 'ms';
+      byParent.set(parent, n + 1);
+    });
+
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        entry.target.classList.toggle('is-visible', entry.isIntersecting);
+      });
+    }, { threshold:0.1, rootMargin:'0px 0px -10% 0px' });
+    els.forEach(function(el){ io.observe(el); });
+  })();
+
+  // discourage saving/dragging portfolio media (on top of the baked-in watermark)
+  (function(){
+    var gallery = document.getElementById('roboty');
+    if(!gallery) return;
+    gallery.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+    gallery.addEventListener('dragstart', function(e){ e.preventDefault(); });
+  })();
+
+  // instead of opening the mail app; clicking the rest of the row still
+  // opens mailto: as a normal, expected link)
+  (function(){
+    var goEl = document.getElementById('copyEmailGo');
+    if(!goEl) return;
+    var restore = goEl.textContent;
+    function copy(e){
+      e.preventDefault();
+      e.stopPropagation();
+      var email = goEl.getAttribute('data-email');
+      function done(ok){
+        goEl.textContent = ok ? 'скопійовано ✓' : email;
+        setTimeout(function(){ goEl.textContent = restore; }, 1800);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(email).then(function(){ done(true); }).catch(function(){ done(false); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = email; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(true); } catch(err){ done(false); }
+        document.body.removeChild(ta);
+      }
+    }
+    goEl.addEventListener('click', copy);
+    goEl.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ copy(e); }
+    });
+  })();
+
+  // відео на телефонах: iOS (енергозбереження) і Android (економія заряду/трафіку)
+  // можуть блокувати autoplay. Пробуємо самі, а якщо не вийшло — показуємо
+  // свою кнопку ▶, і відео стартує від дотику по картці.
+  (function(){
+    var vids = Array.prototype.slice.call(document.querySelectorAll('.item video'));
+    if(!vids.length) return;
+    function tryPlay(v){
+      v.muted = true; v.setAttribute('muted',''); v.playsInline = true;
+      var p = v.play();
+      if(p && p.then){
+        p.then(function(){ v.parentElement.classList.remove('needs-play'); })
+         .catch(function(){ v.parentElement.classList.add('needs-play'); });
+      }
+    }
+    vids.forEach(function(v){
+      v.addEventListener('playing', function(){ v.parentElement.classList.remove('needs-play'); });
+      v.parentElement.addEventListener('click', function(){ tryPlay(v); });
+    });
+    // грати тільки те, що на екрані — і повторна спроба щоразу, коли картка з'являється
+    if('IntersectionObserver' in window){
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting) tryPlay(e.target); else e.target.pause();
+        });
+      }, { threshold:0.25 });
+      vids.forEach(function(v){ io.observe(v); });
+    } else {
+      vids.forEach(tryPlay);
+    }
+    // перший дотик будь-де на сторінці теж «розблоковує» відео
+    function unlock(){
+      vids.forEach(tryPlay);
+      ['touchend','click','keydown'].forEach(function(ev){ window.removeEventListener(ev, unlock); });
+    }
+    ['touchend','click','keydown'].forEach(function(ev){ window.addEventListener(ev, unlock, {passive:true}); });
+  })();
+</script>
+</body>
+</html>
